@@ -1,0 +1,126 @@
+.app-container {
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+  font-family: sans-serif;
+}
+
+.input-group, .deck-group, .study-container {
+  margin-bottom: 20px;
+}
+
+.input-group input, .deck-group select, .deck-group button {
+  margin: 5px;
+  padding: 8px;
+}
+
+.cards-table {
+  margin-top: 20px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.row {
+  display: flex;
+  margin: 8px 0;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+  flex-wrap: nowrap;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.row.header {
+  font-weight: bold;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 5px;
+  white-space: nowrap;
+}
+
+.row > div:nth-child(1),
+.row > div:nth-child(2) {
+  flex: 1 1 35%;
+  word-break: break-word;
+  padding-right: 15px;
+  box-sizing: border-box;
+}
+
+.row > div:nth-child(3) {
+  flex: 0 0 90px !important;
+  width: 90px !important;
+  max-width: 90px !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  text-align: center !important;
+  padding: 0 !important;
+  margin: 0 auto !important;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.row > div:nth-child(3) input {
+  margin: 0 auto !important;
+  padding: 0 !important;
+  display: block !important;
+  cursor: pointer;
+  width: 16px;
+  height: 16px;
+}
+
+.row > div:nth-child(4) {
+  flex: 0 0 130px !important;
+  width: 130px !important;
+  max-width: 130px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 5px !important;
+  padding-right: 0 !important;
+  box-sizing: border-box;
+}
+
+.row > div:nth-child(4) button {
+  width: 100%;
+  padding: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+#study-card {
+  cursor: pointer;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+  padding: 40px 20px;
+  margin: 15px 0;
+  text-align: center;
+  font-size: 20px;
+  border-radius: 4px;
+}
+
+.study-container label {
+  cursor: pointer;
+}
+
+#pos {
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+.empty-notice {
+  text-align: center;
+  padding: 10px;
+  color: #888;
+  font-style: italic;
+}
+
+.btn-shuffle {
+  margin-left: 10px;
+}
+
+.btn-prev {
+  margin-left: 5px;
+}
